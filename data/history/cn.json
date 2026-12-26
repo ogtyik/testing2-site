@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "as_of": "2026-12-11",
+      "pct_ma": 37.8,
+      "pct_ma50": 52.6,
+      "adv": 162,
+      "dec": 333,
+      "ad_line": -4284,
+      "mcclellan": 30.2,
+      "nh": 11,
+      "nl": 3,
+      "n_latest": 484,
+      "market_adv": 2731,
+      "market_dec": 2145
+    },
+    {
+      "as_of": "2026-12-17",
+      "pct_ma": 35.4,
+      "pct_ma50": 54.6,
+      "pct_ma_chg20": 14.4,
+      "adv": 256,
+      "dec": 239,
+      "ad_line": -3006,
+      "ad_pct20": 4.3,
+      "mcclellan": 40.4,
+      "nh": 13,
+      "nl": 1,
+      "n_latest": 486,
+      "market_adv": 1490,
+      "market_dec": 3336
+    },
+    {
+      "as_of": "2026-12-25",
+      "pct_ma": 34.6,
+      "pct_ma50": 48.3,
+      "pct_ma_chg20": 7.7,
+      "adv": 140,
+      "dec": 354,
+      "ad_line": -5163,
+      "ad_pct20": -1.3,
+      "mcclellan": -3.4,
+      "nh": 13,
+      "nl": 27,
+      "n_latest": 488,
+      "market_adv": 683,
+      "market_dec": 4294
+    }
+  ]
+}
