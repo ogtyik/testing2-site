@@ -1,16 +1,16 @@
 {
  "meta": {
   "as_of": "2026-12-25",
-  "generated": "2026-12-26 20:21 HKT",
+  "generated": "2026-12-26 20:56 HKT",
   "markets": [
    "hk",
    "us",
    "cn"
   ],
   "sources": {
-   "yahoo": 1722,
+   "yahoo": 1726,
    "nasdaq": 0,
-   "tencent": 11,
+   "tencent": 7,
    "cache": 0,
    "fail": 5
   },
@@ -86696,7 +86696,7 @@
     },
     "spread": {
      "name": "CCC 信用利差（OAS）",
-     "axis": "left",
+     "axis": "right2",
      "source": "fred",
      "dates": [
       "2017-01-25",
